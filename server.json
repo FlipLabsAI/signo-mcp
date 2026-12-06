@@ -3,8 +3,8 @@
   "name": "fi.signo/signo",
   "title": "Signo",
   "description": "AI agents that watch DeFi positions: read a wallet report, draft agents for the owner to sign.",
-  "version": "1.0.1",
-  "websiteUrl": "https://docs.signo.fi/for-assistants/",
+  "version": "1.0.2",
+  "websiteUrl": "https://docs.signo.fi/for-assistants/?utm_source=mcp_registry&utm_medium=directory",
   "repository": {
     "url": "https://github.com/FlipLabsAI/signo-mcp",
     "source": "github"

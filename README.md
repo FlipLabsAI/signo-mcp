@@ -2,7 +2,7 @@
 
 [![Signo MCP connector](https://glama.ai/mcp/connectors/fi.signo/signo/badges/score.svg)](https://glama.ai/mcp/connectors/fi.signo/signo) [![smithery badge](https://smithery.ai/badge/signo/Signo)](https://smithery.ai/servers/signo/Signo) [![M8ven Score](https://m8ven.ai/badge/mcp/fliplabsai-signo-mcp-0igvdy?v=f9f9d90c865994ab64a70c22279295a1&variant=verified)](https://m8ven.ai/mcp/fliplabsai-signo-mcp-0igvdy?s=readme)
 
-[Signo](https://signo.fi) gives your AI assistant tools to set up agents that watch DeFi positions and alert you on Telegram. An agent can watch an Aave health factor, an LP range, a Pendle maturity or idle cash, and prepare the next step for you to sign.
+[Signo](https://signo.fi/?utm_source=github&utm_medium=signo_mcp_readme) gives your AI assistant tools to set up agents that watch DeFi positions and alert you on Telegram. An agent can watch an Aave health factor, an LP range, a Pendle maturity or idle cash, and prepare the next step for you to sign.
 
 The assistant only drafts. The wallet owner reviews every draft and signs it in Signo. The assistant never gets wallet keys or spending rights.
 
@@ -47,7 +47,7 @@ ChatGPT (developer mode), with your account:
 2. Create an app named Signo with `https://app.signo.fi/api/mcp/account` and OAuth.
 3. Sign in with your wallet on the Signo page and click Allow.
 
-More setup detail: [docs.signo.fi/for-assistants](https://docs.signo.fi/for-assistants/).
+More setup detail: [docs.signo.fi/for-assistants](https://docs.signo.fi/for-assistants/?utm_source=github&utm_medium=signo_mcp_readme).
 
 ## Tools
 
@@ -84,8 +84,8 @@ See [examples/prompts.md](examples/prompts.md).
 
 ## Links
 
-- Website: [signo.fi](https://signo.fi)
-- Docs: [docs.signo.fi](https://docs.signo.fi)
+- Website: [signo.fi](https://signo.fi/?utm_source=github&utm_medium=signo_mcp_readme)
+- Docs: [docs.signo.fi](https://docs.signo.fi/?utm_source=github&utm_medium=signo_mcp_readme)
 - Privacy: [signo.fi/legal/privacy](https://signo.fi/legal/privacy)
 - Terms: [signo.fi/legal/terms](https://signo.fi/legal/terms)
 
